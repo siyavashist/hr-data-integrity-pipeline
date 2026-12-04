@@ -1,0 +1,40 @@
+emp_id,event_type,effective_date,detail
+EMP001,Hire,2023-03-23,Payroll Analyst
+EMP002,Hire,2024-01-06,Operations Analyst
+EMP003,Hire,2024-04-11,Client Service Rep
+EMP004,Hire,2022-03-19,Compliance Associate
+EMP005,Hire,2023-06-11,HR Coordinator
+EMP006,Hire,2022-05-11,Payroll Analyst
+EMP007,Hire,2023-05-23,Operations Analyst
+EMP008,Hire,2021-09-14,Client Service Rep
+EMP009,Hire,2024-07-11,Compliance Associate
+EMP010,Hire,2024-03-30,HR Coordinator
+EMP011,Hire,2021-04-15,Payroll Analyst
+EMP012,Hire,2024-02-18,Operations Analyst
+EMP013,Hire,2023-05-12,Client Service Rep
+EMP014,Hire,2021-09-02,Compliance Associate
+EMP015,Hire,2024-02-25,HR Coordinator
+EMP016,Hire,2024-04-09,Payroll Analyst
+EMP017,Hire,2022-01-23,Operations Analyst
+EMP018,Hire,2024-01-30,Client Service Rep
+EMP019,Hire,2021-05-06,Compliance Associate
+EMP020,Hire,2023-10-17,HR Coordinator
+EMP021,Hire,2022-10-09,Payroll Analyst
+EMP022,Hire,2023-07-21,Operations Analyst
+EMP023,Hire,2022-05-27,Client Service Rep
+EMP024,Hire,2022-05-18,Compliance Associate
+EMP025,Hire,2022-09-10,HR Coordinator
+EMP026,Hire,2022-12-08,Payroll Analyst
+EMP027,Hire,2024-06-04,Operations Analyst
+EMP028,Hire,2023-11-18,Client Service Rep
+EMP029,Hire,2022-12-05,Compliance Associate
+EMP030,Hire,2023-05-17,HR Coordinator
+EMP031,Hire,2021-06-11,Payroll Analyst
+EMP032,Hire,2022-10-08,Operations Analyst
+EMP033,Hire,2022-12-22,Client Service Rep
+EMP035,Hire,2021-05-24,HR Coordinator
+EMP036,Hire,2023-09-01,Payroll Analyst
+EMP005,Termination,2026-10-31,Resignation
+EMP017,Leave of Absence,2026-11-02,Parental leave
+EMP011,Compensation Change,2026-11-01,Merit increase
+EMP034,Hire,2026-11-23,Operations Analyst
