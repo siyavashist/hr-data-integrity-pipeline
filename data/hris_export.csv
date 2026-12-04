@@ -1,0 +1,37 @@
+emp_id,first_name,last_name,job_code,department,status,hire_date,term_date,annual_salary,benefit_plan
+EMP001,Ava,Nguyen,J110,Finance,Active,2023-03-23,,70500,EMP-S
+EMP002,Noah,Okafor,J120,Operations,Active,2024-01-06,,59500,EMP-S
+EMP003,Maya,Patel,J130,Client Services,Active,2024-04-11,,49500,EMP-F
+EMP004,Liam,Martin,J140,Compliance,Active,2022-03-19,,64000,EMP-S
+EMP005,Zara,Chen,J100,Human Resources,Terminated,2023-06-11,2026-10-31,52500,EMP-S
+EMP006,Owen,Silva,J110,Finance,Active,2022-05-11,,73500,EMP-S
+EMP007,Isla,Tremblay,J120,Operations,Active,2023-05-23,,61000,EMP-S
+EMP008,Ethan,Singh,J130,Client Services,Active,2021-09-14,,49000,EMP-S
+EMP009,Nora,Roy,J140,Compliance,Active,2024-07-11,,69500,EMP-S
+EMP010,Leo,Khan,J100,Human Resources,Active,2024-03-30,,61500,EMP-S
+EMP011,Priya,Walker,J110,Finance,Active,2021-04-15,,79000,EMP-F
+EMP012,Marcus,Ahmed,J120,Operations,Active,2024-02-18,,65000,EMP-S
+EMP013,Chloe,Lopez,J130,Client Services,Active,2023-05-12,,50000,EMP-F
+EMP014,Daniel,Fraser,J140,Compliance,Active,2021-09-02,,66500,EMP-S
+EMP015,Aisha,Kim,J100,Human Resources,Active,2024-02-25,,61500,EMP-F
+EMP016,Samuel,Dubois,J110,Finance,Active,2024-04-09,,66000,EMP-S
+EMP017,Tessa,Shah,J120,Operations,Leave,2022-01-23,,76500,EMP-S
+EMP018,Victor,Murray,J130,Client Services,Active,2024-01-30,,54000,EMP-S
+EMP019,Hana,Ito,J140,Compliance,Active,2021-05-06,,64000,EMP-S
+EMP020,Jordan,Costa,J100,Human Resources,Active,2023-10-17,,62000,EMP-S
+EMP021,Sofia,Bauer,J110,Finance,Active,2022-10-09,,77500,EMP-F
+EMP022,Caleb,Young,J120,Operations,Active,2023-07-21,,73500,EMP-S
+EMP023,Mei,Reyes,J130,Client Services,Active,2022-05-27,,54000,EMP-F
+EMP024,Andre,Hall,J140,Compliance,Active,2022-05-18,,68000,EMP-S
+EMP025,Lena,Lam,J100,Human Resources,Active,2022-09-10,,53500,EMP-S
+EMP026,Ravi,Gill,J110,Finance,Active,2022-12-08,,77000,EMP-F
+EMP027,Emma,Cook,J120,Operations,Active,2024-06-04,,72500,EMP-F
+EMP028,Felix,Mehta,J130,Client Services,Active,2023-11-18,,49000,EMP-S
+EMP029,Dina,Boyd,J140,Compliance,Active,2022-12-05,,75500,EMP-S
+EMP030,Omar,Zhou,J100,Human Resources,Active,2023-05-17,,54500,EMP-F
+EMP031,Grace,Price,J110,Finance,Active,2021-06-11,,61500,EMP-S
+EMP032,Tobias,Rossi,J120,Operations,Active,2022-10-08,,76500,EMP-S
+EMP033,Yara,Gauthier,J130,Client Services,Active,2022-12-22,,53500,EMP-S
+EMP034,Colin,Ali,J140,Compliance,Active,2026-11-23,,81500,EMP-F
+EMP035,Ines,Wood,J100,Human Resources,Active,2021-05-24,,65000,EMP-F
+EMP036,Reid,Ross,J110,Finance,Active,2023-09-01,,63000,EMP-F
